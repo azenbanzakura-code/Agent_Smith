@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{{TITLE}}</title>
+  <link rel="stylesheet" href="../styles.css">
+</head>
+<body>
+
+<header class="section">
+  <div class="container">
+    <h2>LOGO</h2>
+  </div>
+</header>
+
+<main>
+  <!-- Главная страница: Hero-блок -->
+  <section class="section" id="hero">
+    <div class="container">
+      {{HERO_BLOCK}}
+    </div>
+  </section>
+
+  <!-- Преимущества -->
+  <section class="section" id="advantages">
+    <div class="container">
+      <h2>Преимущества</h2>
+      <div class="grid">
+        {{ADVANTAGES_BLOCKS}}
+      </div>
+    </div>
+  </section>
+
+  <!-- Разделы продуктов -->
+  <section class="section" id="products">
+    <div class="container">
+      <h2>Разделы продуктов</h2>
+      <div class="grid">
+        <article class="card">{{HANGARS_SUMMARY}}</article>
+        <article class="card">{{PRODUCTION_BUILDINGS_SUMMARY}}</article>
+        <article class="card">{{WAREHOUSES_SUMMARY}}</article>
+        <article class="card">{{CABINS_SUMMARY}}</article>
+        <article class="card">{{VENTILATION_SUMMARY}}</article>
+        <article class="card">{{METAL_STRUCTURES_SUMMARY}}</article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Детальные страницы продуктов -->
+  <section class="section" id="product-details">
+    <div class="container">
+      <h2>Детальные страницы</h2>
+      <div class="grid">
+        <article class="card">{{HANGARS_DETAIL}}</article>
+        <article class="card">{{CABINS_DETAIL}}</article>
+        <article class="card">{{VENTILATION_DETAIL}}</article>
+        <article class="card">{{METAL_STRUCTURES_DETAIL}}</article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Галерея с кейсами -->
+  <section class="section" id="gallery">
+    <div class="container">
+      <h2>Галерея с кейсами</h2>
+      <p>{{GALLERY_NOTE_CATALOG_DUPLICATE}}</p>
+      <div class="grid">
+        {{CASE_GALLERY_ITEMS}}
+      </div>
+    </div>
+  </section>
+
+  <!-- О нас -->
+  <section class="section" id="about">
+    <div class="container">
+      <h2>О нас</h2>
+      <p>{{ABOUT_TEXT}}</p>
+    </div>
+  </section>
+
+  <!-- Блог -->
+  <section class="section" id="blog">
+    <div class="container">
+      <h2>Блог</h2>
+      <div class="grid">
+        <article class="card"><a href="{{VK_LINK}}">ВК</a></article>
+        <article class="card"><a href="{{DZEN_LINK}}">Дзен</a></article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Контакты + CTA -->
+  <section class="section" id="contacts">
+    <div class="container card">
+      <h2>Контакты</h2>
+      <p>{{CONTACTS_TEXT}}</p>
+      <a href="mailto:{{EMAIL}}" class="btn">{{CTA_TEXT}}</a>
+    </div>
+  </section>
+</main>
+
+<footer class="section">
+  <div class="container">
+    <p>© Company</p>
+  </div>
+</footer>
+
+</body>
+</html>
